@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 Versioning of this project adheres to the [Semantic Versioning](https://semver.org/spec/v2.0.0.html) spec.
 
+## v0.4.1
+
+Released 2026-12-14
+
+- spell neighbourhood correctly in settlements.sql (a typo was excluding all place=neighbourhood nodes from this layer)
+- upgrade to DuckDB 2.0 and duckdb-osmium 0.6.1, the latter of which has significant performance improvements
+
+
 ## v0.4.0
 
 Released 2026-09-13
